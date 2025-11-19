@@ -1,0 +1,5 @@
+{
+  "name": "Avengers Food Delivery",
+  "description": "A secure, role-based food delivery application. Features dynamic content filtering based on user country and strict RBAC (Role-Based Access Control) for checkout and administrative actions.",
+  "requestFramePermissions": []
+}
